@@ -1,2 +1,15 @@
 weka*/
 weka*.zip
+pycode/.venv
+.env
+*.class
+*.exe
+*.res
+__pycache__/
+.venv/
+node_modules/
+*.pyc
+*.o
+build/
+target/
+.DS_Store
